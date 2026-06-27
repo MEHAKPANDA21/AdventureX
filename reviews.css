@@ -1,0 +1,389 @@
+/* ==========================================
+        GOOGLE FONT
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================
+        RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f8f9fb;
+    color:#222;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* ==========================================
+        NAVBAR
+========================================== */
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#fff;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    z-index:1000;
+}
+
+.navbar{
+    width:90%;
+    max-width:1400px;
+    margin:auto;
+    height:80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width:45px;
+}
+
+.logo h2{
+    color:#111827;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#374151;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#ff6b00;
+}
+
+.book-btn{
+    text-decoration:none;
+    background:#ff6b00;
+    color:white;
+    padding:12px 28px;
+    border-radius:50px;
+    font-weight:600;
+}
+
+/* ==========================================
+        HERO
+========================================== */
+
+.reviews-hero{
+    margin-top:80px;
+    height:350px;
+    background:url("../images/review-banner.jpg") center/cover;
+    position:relative;
+}
+
+.overlay{
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.45);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    color:white;
+}
+
+.overlay h1{
+    font-size:3.5rem;
+}
+
+.overlay p{
+    margin-top:15px;
+}
+
+/* ==========================================
+        OVERALL RATING
+========================================== */
+
+.overall-rating{
+    text-align:center;
+    margin:80px 0;
+}
+
+.overall-rating h2{
+    font-size:3rem;
+    color:#ff6b00;
+}
+
+.overall-rating p{
+    color:#6b7280;
+    margin-top:10px;
+}
+
+/* ==========================================
+        REVIEW GRID
+========================================== */
+
+.reviews,
+.testimonial-section{
+
+    width:90%;
+    max-width:1400px;
+
+    margin:80px auto;
+
+}
+
+.review-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:30px;
+
+}
+
+.review-card{
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.review-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.review-card img{
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    margin-bottom:20px;
+
+}
+
+.review-card h3{
+
+    color:#111827;
+
+}
+
+.stars{
+
+    color:#ffb400;
+
+    margin:15px 0;
+
+}
+
+.review-card p{
+
+    color:#6b7280;
+
+    line-height:1.8;
+
+}
+
+/* ==========================================
+        TESTIMONIAL SECTION
+========================================== */
+
+.testimonial-section h2{
+    text-align:center;
+    font-size:2.5rem;
+    color:#111827;
+    margin-bottom:50px;
+}
+
+/* ==========================================
+        FOOTER
+========================================== */
+
+footer{
+    background:#111827;
+    color:#fff;
+    margin-top:100px;
+    padding:60px 10%;
+}
+
+.footer-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:40px;
+}
+
+.footer-box h2,
+.footer-box h3{
+    margin-bottom:18px;
+}
+
+.footer-box p{
+    color:#d1d5db;
+    line-height:2;
+}
+
+.footer-box a{
+    display:block;
+    color:#d1d5db;
+    text-decoration:none;
+    margin-bottom:12px;
+    transition:.3s;
+}
+
+.footer-box a:hover{
+    color:#ff6b00;
+}
+
+footer hr{
+    margin:40px 0 20px;
+    border:none;
+    border-top:1px solid rgba(255,255,255,.2);
+}
+
+.copyright{
+    text-align:center;
+    color:#d1d5db;
+}
+
+/* ==========================================
+        RESPONSIVE
+========================================== */
+
+@media(max-width:992px){
+
+.nav-links{
+display:none;
+}
+
+.footer-container{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+.overlay h1{
+font-size:2.5rem;
+}
+
+}
+
+@media(max-width:768px){
+
+.review-grid{
+grid-template-columns:1fr;
+}
+
+.review-card{
+padding:25px;
+}
+
+.review-card img{
+width:80px;
+height:80px;
+}
+
+.overall-rating h2{
+font-size:2.2rem;
+}
+
+.testimonial-section h2{
+font-size:2rem;
+}
+
+.overlay h1{
+font-size:2.2rem;
+}
+
+}
+
+/* ==========================================
+        DARK MODE
+========================================== */
+
+.dark-mode{
+    background:#111827;
+}
+
+.dark-mode .review-card{
+    background:#1f2937;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3{
+    color:#fff;
+}
+
+.dark-mode p{
+    color:#d1d5db;
+}
+
+.dark-mode footer{
+    background:#0f172a;
+}
+
+/* ==========================================
+        ANIMATIONS
+========================================== */
+
+.review-card{
+    animation:fadeUp .8s ease;
+}
+
+@keyframes fadeUp{
+
+0%{
+opacity:0;
+transform:translateY(40px);
+}
+
+100%{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+.review-card img{
+transition:.4s;
+}
+
+.review-card:hover img{
+transform:scale(1.08);
+}
+
+.review-card:hover{
+box-shadow:0 25px 50px rgba(0,0,0,.12);
+}
